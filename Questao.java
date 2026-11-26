@@ -1,14 +1,12 @@
 import java.util.List;
 
 /**
- * Representa uma questão do Quiz.
- * Se o professor já forneceu a sua Questao.java, use a dele no lugar desta
- * (e ajuste os nomes dos métodos no Main, se forem diferentes).
+ * Representa uma questão do Quiz: enunciado, alternativas e resposta correta.
  */
 public class Questao {
     private final String enunciado;
     private final List<String> alternativas;
-    private final int respostaCorreta; // 1 a 4
+    private final int respostaCorreta; // número da alternativa correta (1 a 5)
 
     public Questao(String enunciado, List<String> alternativas, int respostaCorreta) {
         this.enunciado = enunciado;
